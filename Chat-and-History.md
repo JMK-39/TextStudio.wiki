@@ -19,3 +19,5 @@ The server chat page controls the following settings; defaults are shown here, r
 | Signature stripping | Enabled | Removes chat signatures before message broadcast |
 
 Signature stripping changes how chat messages are sent; it does not remove server logs or guarantee that conversations cannot be recorded. Timestamps, duplicate compaction, scrollbars, and avatars are separate client-local preferences.
+
+The copy canvas keeps its search, navigation and Back controls above the history frame. Long control labels scroll within their fixed buttons; they do not widen the toolbar.
