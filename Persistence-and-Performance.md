@@ -4,10 +4,12 @@
 
 | Location | Stored data |
 | --- | --- |
-| `config/kineticcore/textstudio_effects.toml` | Local effect presets and rendering performance settings |
-| `config/kineticcore/chat.toml` | Server chat settings and local display preferences, on their respective instance |
+| `config/kineticcore/textstudio/textstudio_effects.toml` | Local effect presets and rendering performance settings |
+| `config/kineticcore/textstudio/chat.toml` | Server chat settings and local display preferences, on their respective instance |
 | World saved data `textstudio_chat_history` | Per-player persistent chat and input history in the overworld data storage |
 | Player NBT | Custom display name, selected effect, and style flags |
+
+Text Studio 26.11.24 moves the two TOML files from the top level of `config/kineticcore/` when their modules load. A file at the new path takes precedence, and the conflicting old file stays at its previous path.
 
 History storage has an additional **8 MiB per-player encoded-data budget** and discards the oldest chat records when limits are exceeded. Displayed history is therefore bounded even when the line limit is large.
 
