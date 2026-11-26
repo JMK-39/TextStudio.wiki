@@ -17,11 +17,10 @@ Preview your own text while adjusting supported speed, amplitude, width, color, 
 
 Type your announcement into the live preview. Select Elegant Wave, then Typewriter, and watch the same text change as each preset animates.
 
-![Entering a sample line and switching the live preview from Elegant Wave to Typewriter](https://raw.githubusercontent.com/wiki/JMK-39/TextStudio/media/tutorials-20261126/en.gif)
+![Entering a sample line and switching the live preview from Elegant Wave to Typewriter](https://raw.githubusercontent.com/wiki/JMK-39/TextStudio/media/bilingual-editors/TextStudio/en.gif)
 
-#### Narrated walkthrough
+[Watch with English narration](https://raw.githubusercontent.com/wiki/JMK-39/TextStudio/media/bilingual-editors/TextStudio/en.mp4) · [Download English subtitles](https://raw.githubusercontent.com/wiki/JMK-39/TextStudio/media/bilingual-editors/TextStudio/en.srt)
 
-https://github.com/user-attachments/assets/728d150b-fc11-4c93-8925-cfe02079621f
 
 The guide lets you select a preset and copy complete styled text, a prefix, or a stop code. A prefix affects following text until a stop code appears. The editor can copy effect parameters together with the preview text, making it useful for composing a specific visual result.
 

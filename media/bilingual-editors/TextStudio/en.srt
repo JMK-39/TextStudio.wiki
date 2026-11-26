@@ -1,0 +1,11 @@
+1
+00:00:00,384 --> 00:00:02,974
+Type your announcement into the live preview.
+
+2
+00:00:05,996 --> 00:00:09,116
+Choose Elegant Wave and see the text ripple.
+
+3
+00:00:10,112 --> 00:00:14,462
+Switch to Typewriter and watch the same text appear letter by letter.
