@@ -2,6 +2,8 @@
 
 # Player display-name commands
 
+Open **F6 → TextStudio → Colorful player names** to control how this client renders TextStudio player-name effects. The switch starts on. When you turn it off, chat names, overhead name tags and the Tab list use their regular game or team styling. Custom names and effects on other text remain visible.
+
 These commands act on the executing player; they are not account-name changes.
 
 | Command | Action |
